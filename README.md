@@ -24,11 +24,15 @@ It tokenizes Lox source code, constructs an Abstract Syntax Tree (AST) via recur
 - Python 3.14+ (no external dependencies required)
 
 ### Running the Interpreter
-
-**Execute a Lox source file:**
-```bash
-python app/main.py run script.lox
-```
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Deeptanshu-ray/lox-interpreter.git
+   cd lox-interpreter
+   ```
+2. **Execute a Lox source file:**
+    ```bash
+    python app/main.py run script.lox
+    ```
 ## Examples
 
 ### 1. Control Flow & Loops (Fibonacci Sequence)

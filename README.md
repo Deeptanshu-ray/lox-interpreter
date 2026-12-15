@@ -27,7 +27,8 @@ It tokenizes Lox source code, constructs an Abstract Syntax Tree (AST) via recur
 
 **Execute a Lox source file:**
 ```bash
-python main.py run script.lox
+python app/main.py run script.lox
+```
 ## Examples
 
 ### 1. Control Flow & Loops (Fibonacci Sequence)

@@ -21,7 +21,7 @@ It tokenizes Lox source code, constructs an Abstract Syntax Tree (AST) via recur
 ## Usage
 
 ### Prerequisites
-- Python 3.10+ (no external dependencies required)
+- Python 3.14+ (no external dependencies required)
 
 ### Running the Interpreter
 
